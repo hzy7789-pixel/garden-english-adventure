@@ -1,9 +1,9 @@
 // 缓存只管理本应用前缀和作用域，完全独立于 localStorage 存档。
-const IMPRINT='8948e7c63617fccf';
+const IMPRINT='958fb2a486c13d9b';
 const prefix='garden-english-adventure:'+self.registration.scope+':';
 const cacheName=prefix+IMPRINT;
 const page=new URL('index.html',self.registration.scope).href;
-const files=["assets/index-DdUv6sAB.js","assets/index-qrwKRI6E.css","icon-192.png","icon-512.png","index.html","manifest.webmanifest"].map(path=>new URL(path,self.registration.scope).href);
+const files=["assets/index-Cbeeahh0.js","assets/index-qrwKRI6E.css","icon-192.png","icon-512.png","index.html","manifest.webmanifest"].map(path=>new URL(path,self.registration.scope).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(cacheName);
   await cache.addAll(files.map(url=>new Request(url,{cache:'reload'})));
